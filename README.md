@@ -58,8 +58,7 @@ I enjoy building clean, maintainable software that solves real-world problems. M
 ## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=NamVanna&theme=github-dark-blue&hide_border=true&background=0E1116&ring=0A5CFF&fire=E6261F&currStreakLabel=FFB400" alt="GitHub streak" width="49%">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NamVanna&bg_color=0e1116&color=ffffff&line=0a5cff&point=ffb400&area=true&area_color=0a5cff&hide_border=true" alt="Contribution graph" width="49%">
+  <img src="https://streak-stats.demolab.com?user=NamVanna&theme=github-dark-blue&hide_border=true&background=0E1116&ring=0A5CFF&fire=E6261F&currStreakLabel=FFB400" alt="GitHub streak" width="70%">
 </p>
 
 ## Education & training
