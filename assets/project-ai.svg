@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="150" viewBox="0 0 320 150" role="img" aria-label="AI Q&amp;A System">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mv{animation:mv 6s linear infinite}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-52px)}}
+.fl{animation:fl 3s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="320" height="150" rx="16"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="320" height="150" fill="#00a05a"/>
+<path d="M-10 92H120L170 50H330" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="14 9" opacity=".5"/><g class="fl"><rect x="150" y="14" width="72" height="28" rx="12" fill="#fff"/><text x="186" y="33" text-anchor="middle" font-size="13" font-weight="800" fill="#111">Ask…</text></g><g class="fl" style="animation-delay:1.2s"><rect x="210" y="52" width="92" height="28" rx="12" fill="#0e1116" opacity=".85"/><text x="256" y="71" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Answer ✓</text></g>
+<rect x="16" y="14" rx="11" width="112" height="22" fill="#0e1116" opacity=".85"/>
+<text x="27" y="29" font-size="12" font-weight="700" fill="#fff">In development</text>
+<text x="18" y="126" font-size="19" font-weight="800" fill="#fff">AI Q&amp;A System</text>
+<text x="18" y="143" font-size="12" font-weight="600" fill="#fff" opacity=".85">Spring Boot · Spring AI · RAG</text>
+</g></svg>

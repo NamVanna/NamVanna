@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="496" viewBox="0 0 1000 496" role="img" aria-label="Tech stack drawn as metro lines">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#9aa4b2}
+.ln{fill:none;stroke-width:8;stroke-linecap:round}
+.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 1.4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.st{fill:#0e1116;stroke:#fff;stroke-width:3;opacity:0;animation:pop .35s ease-out forwards}
+.lb{opacity:0;animation:pop .45s ease-out forwards}
+@keyframes pop{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<rect width="1000" height="496" rx="20" fill="#0e1116"/>
+<text x="40" y="34" font-size="13" class="m" font-weight="600">TECH STACK · each line is part of the stack</text>
+<circle cx="52" cy="66" r="15" fill="#e6261f"/><text x="52" y="71" text-anchor="middle" font-size="13" font-weight="800">F</text>
+<text x="78" y="71" font-size="16" font-weight="700">Frontend</text>
+<path class="ln draw" style="--l:534;animation-delay:0.00s" stroke="#e6261f" d="M230 66H745"/>
+<circle class="st" style="animation-delay:0.15s" cx="240" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.20s" x="234" y="93" font-size="13" font-weight="600">Next.js</text>
+<circle class="st" style="animation-delay:0.24s" cx="305" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.29s" x="299" y="93" font-size="13" font-weight="600">React.js</text>
+<circle class="st" style="animation-delay:0.33s" cx="378" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.38s" x="372" y="93" font-size="13" font-weight="600">TypeScript</text>
+<circle class="st" style="animation-delay:0.42s" cx="471" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.47s" x="465" y="93" font-size="13" font-weight="600">JavaScript</text>
+<circle class="st" style="animation-delay:0.51s" cx="564" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.56s" x="558" y="93" font-size="13" font-weight="600">Tailwind CSS</text>
+<circle class="st" style="animation-delay:0.60s" cx="673" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.65s" x="667" y="93" font-size="13" font-weight="600">HTML5</text>
+<circle class="st" style="animation-delay:0.69s" cx="741" cy="66" r="7"/>
+<text class="lb" style="animation-delay:0.74s" x="735" y="93" font-size="13" font-weight="600">CSS</text>
+<circle cx="52" cy="128" r="15" fill="#0a5cff"/><text x="52" y="133" text-anchor="middle" font-size="13" font-weight="800">B</text>
+<text x="78" y="133" font-size="16" font-weight="700">Backend</text>
+<path class="ln draw" style="--l:689;animation-delay:0.25s" stroke="#0a5cff" d="M230 128H899"/>
+<circle class="st" style="animation-delay:0.40s" cx="240" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.45s" x="234" y="155" font-size="13" font-weight="600">Java</text>
+<circle class="st" style="animation-delay:0.49s" cx="290" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.54s" x="284" y="155" font-size="13" font-weight="600">Spring Boot</text>
+<circle class="st" style="animation-delay:0.58s" cx="381" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.63s" x="375" y="155" font-size="13" font-weight="600">Spring MVC</text>
+<circle class="st" style="animation-delay:0.67s" cx="475" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.72s" x="469" y="155" font-size="13" font-weight="600">Spring Security</text>
+<circle class="st" style="animation-delay:0.76s" cx="592" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.81s" x="586" y="155" font-size="13" font-weight="600">REST API</text>
+<circle class="st" style="animation-delay:0.85s" cx="672" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.90s" x="666" y="155" font-size="13" font-weight="600">PHP</text>
+<circle class="st" style="animation-delay:0.94s" cx="717" cy="128" r="7"/>
+<text class="lb" style="animation-delay:0.99s" x="711" y="155" font-size="13" font-weight="600">Laravel</text>
+<circle class="st" style="animation-delay:1.03s" cx="785" cy="128" r="7"/>
+<text class="lb" style="animation-delay:1.08s" x="779" y="155" font-size="13" font-weight="600">JWT</text>
+<circle class="st" style="animation-delay:1.12s" cx="833" cy="128" r="7"/>
+<text class="lb" style="animation-delay:1.17s" x="827" y="155" font-size="13" font-weight="600">OAuth2</text>
+<circle class="st" style="animation-delay:1.21s" cx="895" cy="128" r="7"/>
+<text class="lb" style="animation-delay:1.26s" x="889" y="155" font-size="13" font-weight="600">Keycloak</text>
+<circle cx="52" cy="190" r="15" fill="#ffb400"/><text x="52" y="195" text-anchor="middle" font-size="13" font-weight="800">D</text>
+<text x="78" y="195" font-size="16" font-weight="700">Database</text>
+<path class="ln draw" style="--l:644;animation-delay:0.50s" stroke="#ffb400" d="M230 190H855"/>
+<circle class="st" style="animation-delay:0.65s" cx="240" cy="190" r="7"/>
+<text class="lb" style="animation-delay:0.70s" x="234" y="217" font-size="13" font-weight="600">PostgreSQL</text>
+<circle class="st" style="animation-delay:0.74s" cx="340" cy="190" r="7"/>
+<text class="lb" style="animation-delay:0.79s" x="334" y="217" font-size="13" font-weight="600">Redis</text>
+<circle class="st" style="animation-delay:0.83s" cx="397" cy="190" r="7"/>
+<text class="lb" style="animation-delay:0.88s" x="391" y="217" font-size="13" font-weight="600">MyBatis</text>
+<circle class="st" style="animation-delay:0.92s" cx="469" cy="190" r="7"/>
+<text class="lb" style="animation-delay:0.97s" x="463" y="217" font-size="13" font-weight="600">Spring Data JPA</text>
+<circle class="st" style="animation-delay:1.01s" cx="599" cy="190" r="7"/>
+<text class="lb" style="animation-delay:1.06s" x="593" y="217" font-size="13" font-weight="600">Hibernate</text>
+<circle class="st" style="animation-delay:1.10s" cx="683" cy="190" r="7"/>
+<text class="lb" style="animation-delay:1.15s" x="677" y="217" font-size="13" font-weight="600">MySQL</text>
+<circle class="st" style="animation-delay:1.19s" cx="751" cy="190" r="7"/>
+<text class="lb" style="animation-delay:1.24s" x="745" y="217" font-size="13" font-weight="600">SQL Server</text>
+<circle class="st" style="animation-delay:1.28s" cx="851" cy="190" r="7"/>
+<text class="lb" style="animation-delay:1.33s" x="845" y="217" font-size="13" font-weight="600">Oracle</text>
+<circle cx="52" cy="252" r="15" fill="#00a5b5"/><text x="52" y="257" text-anchor="middle" font-size="13" font-weight="800">M</text>
+<text x="78" y="257" font-size="16" font-weight="700">Microservices</text>
+<path class="ln draw" style="--l:513;animation-delay:0.75s" stroke="#00a5b5" d="M230 252H723"/>
+<circle class="st" style="animation-delay:0.90s" cx="240" cy="252" r="7"/>
+<text class="lb" style="animation-delay:0.95s" x="234" y="279" font-size="13" font-weight="600">Spring Cloud</text>
+<circle class="st" style="animation-delay:0.99s" cx="345" cy="252" r="7"/>
+<text class="lb" style="animation-delay:1.04s" x="339" y="279" font-size="13" font-weight="600">Eureka</text>
+<circle class="st" style="animation-delay:1.08s" cx="413" cy="252" r="7"/>
+<text class="lb" style="animation-delay:1.13s" x="407" y="279" font-size="13" font-weight="600">OpenFeign</text>
+<circle class="st" style="animation-delay:1.17s" cx="502" cy="252" r="7"/>
+<text class="lb" style="animation-delay:1.22s" x="496" y="279" font-size="13" font-weight="600">Cloud Gateway</text>
+<circle class="st" style="animation-delay:1.26s" cx="619" cy="252" r="7"/>
+<text class="lb" style="animation-delay:1.31s" x="613" y="279" font-size="13" font-weight="600">Resilience4j</text>
+<circle class="st" style="animation-delay:1.35s" cx="719" cy="252" r="7"/>
+<text class="lb" style="animation-delay:1.40s" x="713" y="279" font-size="13" font-weight="600">Tracing</text>
+<circle cx="52" cy="314" r="15" fill="#e2489a"/><text x="52" y="319" text-anchor="middle" font-size="13" font-weight="800">Q</text>
+<text x="78" y="319" font-size="16" font-weight="700">Messaging</text>
+<path class="ln draw" style="--l:319;animation-delay:1.00s" stroke="#e2489a" d="M230 314H530"/>
+<circle class="st" style="animation-delay:1.15s" cx="240" cy="314" r="7"/>
+<text class="lb" style="animation-delay:1.20s" x="234" y="341" font-size="13" font-weight="600">RabbitMQ</text>
+<circle class="st" style="animation-delay:1.24s" cx="322" cy="314" r="7"/>
+<text class="lb" style="animation-delay:1.29s" x="316" y="341" font-size="13" font-weight="600">Apache Kafka</text>
+<circle class="st" style="animation-delay:1.33s" cx="434" cy="314" r="7"/>
+<text class="lb" style="animation-delay:1.38s" x="428" y="341" font-size="13" font-weight="600">WebSocket</text>
+<circle class="st" style="animation-delay:1.42s" cx="526" cy="314" r="7"/>
+<text class="lb" style="animation-delay:1.47s" x="520" y="341" font-size="13" font-weight="600">STOMP</text>
+<circle cx="52" cy="376" r="15" fill="#00a05a"/><text x="52" y="381" text-anchor="middle" font-size="13" font-weight="800">A</text>
+<text x="78" y="381" font-size="16" font-weight="700">AI · learning</text>
+<path class="ln lb" style="animation-delay:1.25s" stroke="#00a05a" stroke-dasharray="14 9" d="M230 376H640"/>
+<circle class="st" style="animation-delay:1.40s" cx="240" cy="376" r="7"/>
+<text class="lb" style="animation-delay:1.45s" x="234" y="403" font-size="13" font-weight="600">Spring AI</text>
+<circle class="st" style="animation-delay:1.49s" cx="322" cy="376" r="7"/>
+<text class="lb" style="animation-delay:1.54s" x="316" y="403" font-size="13" font-weight="600">Prompt Eng.</text>
+<circle class="st" style="animation-delay:1.58s" cx="423" cy="376" r="7"/>
+<text class="lb" style="animation-delay:1.63s" x="417" y="403" font-size="13" font-weight="600">Embeddings</text>
+<circle class="st" style="animation-delay:1.67s" cx="523" cy="376" r="7"/>
+<text class="lb" style="animation-delay:1.72s" x="517" y="403" font-size="13" font-weight="600">Vector Stores</text>
+<circle class="st" style="animation-delay:1.76s" cx="636" cy="376" r="7"/>
+<text class="lb" style="animation-delay:1.81s" x="630" y="403" font-size="13" font-weight="600">RAG</text>
+<circle cx="52" cy="438" r="15" fill="#8b95a5"/><text x="52" y="443" text-anchor="middle" font-size="13" font-weight="800">T</text>
+<text x="78" y="443" font-size="16" font-weight="700">Tools</text>
+<path class="ln draw" style="--l:554;animation-delay:1.50s" stroke="#8b95a5" d="M230 438H764"/>
+<circle class="st" style="animation-delay:1.65s" cx="240" cy="438" r="7"/>
+<text class="lb" style="animation-delay:1.70s" x="234" y="465" font-size="13" font-weight="600">Git</text>
+<circle class="st" style="animation-delay:1.74s" cx="286" cy="438" r="7"/>
+<text class="lb" style="animation-delay:1.79s" x="280" y="465" font-size="13" font-weight="600">GitHub</text>
+<circle class="st" style="animation-delay:1.83s" cx="348" cy="438" r="7"/>
+<text class="lb" style="animation-delay:1.88s" x="342" y="465" font-size="13" font-weight="600">Docker</text>
+<circle class="st" style="animation-delay:1.92s" cx="416" cy="438" r="7"/>
+<text class="lb" style="animation-delay:1.97s" x="410" y="465" font-size="13" font-weight="600">Maven</text>
+<circle class="st" style="animation-delay:2.01s" cx="479" cy="438" r="7"/>
+<text class="lb" style="animation-delay:2.06s" x="473" y="465" font-size="13" font-weight="600">Gradle</text>
+<circle class="st" style="animation-delay:2.10s" cx="543" cy="438" r="7"/>
+<text class="lb" style="animation-delay:2.15s" x="537" y="465" font-size="13" font-weight="600">Postman</text>
+<circle class="st" style="animation-delay:2.19s" cx="619" cy="438" r="7"/>
+<text class="lb" style="animation-delay:2.24s" x="613" y="465" font-size="13" font-weight="600">OpenAPI</text>
+<circle class="st" style="animation-delay:2.28s" cx="695" cy="438" r="7"/>
+<text class="lb" style="animation-delay:2.33s" x="689" y="465" font-size="13" font-weight="600">IntelliJ</text>
+<circle class="st" style="animation-delay:2.37s" cx="760" cy="438" r="7"/>
+<text class="lb" style="animation-delay:2.42s" x="754" y="465" font-size="13" font-weight="600">VS Code</text>
+</svg>

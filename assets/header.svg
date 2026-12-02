@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Nam Vanna, Full-Stack Developer">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#9aa4b2}
+.ln{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 1.8s ease-out forwards}
+.d2{animation-delay:.25s}.d3{animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.st{fill:#0e1116;stroke:#ffffff;stroke-width:3;opacity:0;animation:pop .4s ease-out forwards}
+.lb{opacity:0;animation:fade .5s ease-out forwards}
+@keyframes pop{to{opacity:1}}
+@keyframes fade{to{opacity:1}}
+.in{opacity:0;animation:up .7s ease-out forwards}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.r{opacity:0;animation:role 9s infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}5%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-6px)}}
+.pulse{transform-origin:850px 174px;transform-box:view-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.r2,.r3,.pulse,.tr{display:none}}
+</style>
+<rect width="1000" height="340" rx="20" fill="#0e1116"/>
+<g class="in"><text x="48" y="92" font-size="20" class="m" font-weight="600">Hi, I'm</text></g>
+<g class="in" style="animation-delay:.15s"><text x="46" y="152" font-size="62" font-weight="800">Nam Vanna</text></g>
+<g font-size="24" font-weight="600">
+<text class="r" x="48" y="198" fill="#0a5cff" style="fill:#5b93ff">Full-Stack Developer</text>
+<text class="r r2" x="48" y="198" style="fill:#ff6a5f">Backend Engineer · Java &amp; Spring Boot</text>
+<text class="r r3" x="48" y="198" style="fill:#2fd48a">AI Enthusiast · Spring AI &amp; RAG</text>
+</g>
+<g class="in" style="animation-delay:.35s" font-size="15">
+<circle cx="54" cy="245" r="5" fill="#e6261f"/><text x="66" y="250" class="m">Phnom Penh, Cambodia</text>
+<circle cx="270" cy="245" r="5" fill="#0a5cff"/><text x="282" y="250" class="m">Build Bright University</text>
+<circle cx="54" cy="275" r="5" fill="#ffb400"/><text x="66" y="280" class="m">Korea Software HRD Center</text>
+</g>
+<g transform="translate(590,30) scale(0.72)">
+<path class="ln draw d1" stroke="#e6261f" d="M20 60H160L260 160V200"/>
+<path class="ln draw d2" stroke="#0a5cff" d="M20 200H260"/>
+<path class="ln draw d3" stroke="#ffb400" d="M260 200V290L330 360H500"/>
+<path class="ln lb" style="animation-delay:1.2s" stroke="#00a05a" stroke-dasharray="16 10" d="M260 200H350L430 120H500"/>
+<circle class="tr" r="5" fill="#fff" opacity="0"><set attributeName="opacity" to=".95" begin="2s"/><animateMotion dur="5s" begin="2s" repeatCount="indefinite" path="M20 60H160L260 160V200"/></circle>
+<circle class="tr" r="5" fill="#fff" opacity="0"><set attributeName="opacity" to=".95" begin="2.3s"/><animateMotion dur="3.5s" begin="2.3s" repeatCount="indefinite" path="M20 200H260"/></circle>
+<circle class="tr" r="5" fill="#fff" opacity="0"><set attributeName="opacity" to=".95" begin="2.6s"/><animateMotion dur="5.5s" begin="2.6s" repeatCount="indefinite" path="M500 360H330L260 290V200"/></circle>
+<circle class="tr" r="5" fill="#fff" opacity="0"><set attributeName="opacity" to=".95" begin="2.9s"/><animateMotion dur="4.5s" begin="2.9s" repeatCount="indefinite" path="M500 120H430L350 200H260"/></circle>
+<circle class="st" style="animation-delay:0.60s" cx="50" cy="60" r="8"/>
+<text class="lb" style="animation-delay:0.70s" x="50" y="38" text-anchor="middle" font-size="17" font-weight="600">Next.js</text>
+<circle class="st" style="animation-delay:0.70s" cx="120" cy="60" r="8"/>
+<text class="lb" style="animation-delay:0.80s" x="120" y="38" text-anchor="middle" font-size="17" font-weight="600">React</text>
+<circle class="st" style="animation-delay:0.80s" cx="210" cy="110" r="8"/>
+<text class="lb" style="animation-delay:0.90s" x="228" y="106" text-anchor="start" font-size="17" font-weight="600">TypeScript</text>
+<circle class="st" style="animation-delay:0.90s" cx="45" cy="200" r="8"/>
+<text class="lb" style="animation-delay:1.00s" x="45" y="230" text-anchor="middle" font-size="17" font-weight="600">Java</text>
+<circle class="st" style="animation-delay:1.00s" cx="115" cy="200" r="8"/>
+<text class="lb" style="animation-delay:1.10s" x="115" y="180" text-anchor="middle" font-size="17" font-weight="600">Spring Boot</text>
+<circle class="st" style="animation-delay:1.10s" cx="190" cy="200" r="8"/>
+<text class="lb" style="animation-delay:1.20s" x="190" y="230" text-anchor="middle" font-size="17" font-weight="600">Security</text>
+<circle class="st" style="animation-delay:1.20s" cx="260" cy="280" r="8"/>
+<text class="lb" style="animation-delay:1.30s" x="246" y="286" text-anchor="end" font-size="17" font-weight="600">PostgreSQL</text>
+<circle class="st" style="animation-delay:1.30s" cx="390" cy="360" r="8"/>
+<text class="lb" style="animation-delay:1.40s" x="390" y="390" text-anchor="middle" font-size="17" font-weight="600">Redis</text>
+<circle class="st" style="animation-delay:1.40s" cx="465" cy="360" r="8"/>
+<text class="lb" style="animation-delay:1.50s" x="465" y="390" text-anchor="middle" font-size="17" font-weight="600">Docker</text>
+<circle class="st" style="animation-delay:1.50s" cx="320" cy="200" r="8"/>
+<text class="lb" style="animation-delay:1.60s" x="320" y="230" text-anchor="middle" font-size="17" font-weight="600">Spring AI</text>
+<circle class="st" style="animation-delay:1.60s" cx="470" cy="120" r="8"/>
+<text class="lb" style="animation-delay:1.70s" x="470" y="98" text-anchor="middle" font-size="17" font-weight="600">RAG</text>
+<circle class="pulse" cx="260" cy="200" r="27" fill="none" stroke="#fff" stroke-width="3" style="transform-origin:260px 200px;transform-box:fill-box"/>
+<circle cx="260" cy="200" r="27" fill="#0e1116" stroke="#fff" stroke-width="7"/>
+<text x="260" y="206" text-anchor="middle" font-size="18" font-weight="800">NV</text>
+<text class="lb" style="animation-delay:1.8s" x="292" y="266" font-size="19" font-weight="800">Nam Vanna</text>
+<text class="lb m" style="animation-delay:1.9s" x="292" y="288" font-size="16" font-weight="500">interchange</text>
+</g>
+</svg>
